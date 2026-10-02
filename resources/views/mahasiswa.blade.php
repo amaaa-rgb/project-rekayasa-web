@@ -1,18 +1,6 @@
-<!DOCTYPE html>
-<html lang="en">
+@extends('layouts.app')
 
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Document</title>
-
-    <link rel="stylesheet" href="{{ asset('bootstrap-5.0.2-dist/css/bootstrap.min.css') }}">
-    <script src="{{ asset('bootstrap-5.0.2-dist/js/bootstrap.bundle.min.js') }}"></script>
-
-</head>
-
-<body class="bg-light d-flex flex-column min-vh-100">
+@section('content')
 
     <nav class="navbar navbar-dark bg-primary">
         <div class="container">
@@ -76,10 +64,4 @@
         </div>
     </div>
 
-    <footer class="bg-light text-dark border-top text-center py-3 mt-auto">
-        <p>&copy; {{ date('Y') }} UNPAM. All rights reserved.</p>
-    </footer>
-
-</body>
-
-</html>
+@endsection
