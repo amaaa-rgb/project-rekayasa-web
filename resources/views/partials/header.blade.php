@@ -10,6 +10,9 @@
           <a class="nav-link text-white" href="{{ url('/profile') }}">Profile</a>
         </li>
         <li class="nav-item">
+          <a class="nav-link text-white" href="{{ url('/project') }}">Project</a>
+        </li>
+        <li class="nav-item">
           <a class="nav-link text-white" href="{{ url('/about') }}">About</a>
         </li>
       </ul>
