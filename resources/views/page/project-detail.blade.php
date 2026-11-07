@@ -39,7 +39,7 @@
         @if ($project->image)
             <div class="project-detail-image-wrapper">
                 <img
-                    src="{{ asset('foto/' . $project->image) }}"
+                    src="{{ asset('img/' . $project->image) }}"
                     alt="Gambar {{ $project->title }}"
                     class="project-detail-image"
                 >

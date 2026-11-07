@@ -8,7 +8,7 @@
         <div class="col-md-6">
             <div class="card shadow-sm border p-4 text-center">
                 <div class="d-flex justify-content-center mb-3">
-                    <img src="{{ asset('foto/foto.jpeg') }}" 
+                    <img src="{{ asset('img/foto.jpeg') }}" 
                          alt="Foto Profile" 
                          class="rounded-circle img-thumbnail"
                          style="width: 120px; height: 120px; object-fit: cover;">

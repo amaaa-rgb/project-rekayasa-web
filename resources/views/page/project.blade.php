@@ -11,7 +11,7 @@
         @foreach ($projects as $project)
         <div class="col-md-4">
             <div class="card h-100 shadow-sm border-0">
-                <img src="{{ asset('foto/' . $project->image) }}" class="card-img-top" 
+                <img src="{{ asset('img/' . $project->image) }}" class="card-img-top" 
                     style="height: 200px; object-fit: cover;" alt="">
                 <div class="card-body">
                     <span class="badge {{ $project->status == 'Selesai' ? 'bg-success' : 'bg-warning' }} mb-2">
