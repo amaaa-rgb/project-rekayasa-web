@@ -1,10 +1,10 @@
 <?php
 
+use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\AdminProjectController;
 use App\Http\Controllers\MahasiswaController;
 use App\Http\Controllers\ProjectController;
 use App\Http\Controllers\LoginController;
-use Illuminate\Support\Facades\Route;
 
 // HALAMAN UTAMA
 Route::get('/', function () {
@@ -36,8 +36,8 @@ Route::post('/login', [LoginController::class, 'login'])
 Route::post('/logout', [LoginController::class, 'logout'])
     ->name('logout');
 
-// ADMIN PANEL
-Route::middleware('auth')->prefix('admin')->name('admin.')->group(function () {
+// ADMIN PANEL TANPA LOGIN
+Route::prefix('admin')->name('admin.')->group(function () {
 
     // DASHBOARD ADMIN
     Route::get('/', function () {
