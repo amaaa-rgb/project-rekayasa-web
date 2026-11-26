@@ -5,6 +5,7 @@ use App\Http\Controllers\AdminProjectController;
 use App\Http\Controllers\MahasiswaController;
 use App\Http\Controllers\ProjectController;
 use App\Http\Controllers\LoginController;
+use App\Http\Controllers\AdminUserController;
 
 // HALAMAN UTAMA
 Route::get('/', function () {
@@ -36,20 +37,22 @@ Route::post('/login', [LoginController::class, 'login'])
 Route::post('/logout', [LoginController::class, 'logout'])
     ->name('logout');
 
-// ADMIN PANEL TANPA LOGIN
+// ADMIN PANEL
 Route::prefix('admin')->name('admin.')->group(function () {
 
-    // DASHBOARD ADMIN
+    // DASHBOARD
     Route::get('/', function () {
         return view('admin.dashboard');
     })->name('home');
 
-    // EXPORT DATA PROJECT KE PDF
+    // CRUD PROJECT
     Route::get('/projects/pdf', [AdminProjectController::class, 'cetakPdf'])
         ->name('projects.pdf');
 
-    // CRUD PROJECT ADMIN
     Route::resource('projects', AdminProjectController::class)
         ->except(['show']);
 
+    // CRUD USERS MENGGUNAKAN AJAX
+    Route::resource('users', AdminUserController::class)
+        ->except(['create', 'show']);
 });

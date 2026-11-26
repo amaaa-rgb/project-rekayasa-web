@@ -71,6 +71,12 @@
             <li class="nav-item">
                 <a class="nav-link {{ request()->routeIs('admin.projects.*') ? 'active' : '' }}" href="{{ route('admin.projects.index') }}">Data Project</a>
             </li>
+            <li class="nav-item">
+                <a class="nav-link {{ request()->routeIs('admin.users.*') ? 'active' : '' }}"
+                href="{{ route('admin.users.index') }}">
+                Data Users
+        </a>
+</li>
         </ul>
     </aside>
 
