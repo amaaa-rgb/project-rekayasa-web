@@ -75,9 +75,9 @@
                 <a class="nav-link {{ request()->routeIs('admin.users.*') ? 'active' : '' }}"
                 href="{{ route('admin.users.index') }}">
                 Data Users
-        </a>
-</li>
-        </ul>
+            </a>
+        </li>
+    </ul>
     </aside>
 
     <main class="admin-content">
